@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-14T05:19:01.801272+00:00",
+  "real_camera_used": false,
+  "real_people_used": false,
+  "input": "Repeated 400 x 400 drawing. One synthetic template. Test-only matching settings.",
+  "scope": "Throughput and UI workflow only. No accuracy or threshold validation.",
+  "passed": true,
+  "synthetic_enrollment": true,
+  "benchmark": {
+    "samples": 49,
+    "measured_fps": 7.98,
+    "reported_fps_median": 8.0,
+    "recognition_ms_mean": 44.06,
+    "recognition_ms_p95": 47.0,
+    "full_processing_ms_mean": 59.08,
+    "process_cpu_percent_mean": 5.4
+  },
+  "cleared_before_next_frame": true,
+  "withdrawal_removed_template": true,
+  "withdrawal_cleared_display": true,
+  "workers_joined": true
+}

@@ -1,0 +1,163 @@
+{
+  "tested_at_utc": "2026-12-13T22:59:25.282527+00:00",
+  "platform": "windows",
+  "method": "Programmatically driven native Windows application UI with real hardware",
+  "real_camera_images_saved": false,
+  "cycles": [
+    {
+      "requested": [
+        640,
+        480
+      ],
+      "measured": {
+        "width": 640,
+        "height": 480,
+        "fps": 29.6,
+        "frames": 91,
+        "target_fps": 30.0
+      },
+      "frames_displayed": 65,
+      "window_visible": true
+    },
+    {
+      "requested": [
+        1280,
+        720
+      ],
+      "measured": {
+        "width": 1280,
+        "height": 720,
+        "fps": 30.0,
+        "frames": 90,
+        "target_fps": 30.0
+      },
+      "frames_displayed": 72,
+      "window_visible": true
+    },
+    {
+      "requested": [
+        640,
+        480
+      ],
+      "measured": {
+        "width": 640,
+        "height": 480,
+        "fps": 29.6,
+        "frames": 91,
+        "target_fps": 30.0
+      },
+      "frames_displayed": 74,
+      "window_visible": true
+    }
+  ],
+  "passed": true,
+  "camera": "HP Wide Vision HD Camera",
+  "formats": [
+    {
+      "width": 640,
+      "height": 360,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 176,
+      "height": 144,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 176,
+      "height": 144,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 352,
+      "height": 288,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 352,
+      "height": 288,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 640,
+      "height": 360,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 640,
+      "height": 480,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 176,
+      "height": 144,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    },
+    {
+      "width": 352,
+      "height": 288,
+      "min_fps": 30.0,
+      "max_fps": 30.0
+    }
+  ],
+  "stop_cleared_preview": true,
+  "close_while_active": true,
+  "worker_joined": true,
+  "maximum_ui_tick_gap_seconds": 0.375
+}

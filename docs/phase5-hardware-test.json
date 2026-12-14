@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-14T05:08:50.655265+00:00",
+  "platform": "windows",
+  "scope": "Real HP preview and YuNet only. No authorized live recognition or enrollment.",
+  "real_images_saved": false,
+  "embedding_calls": 0,
+  "cycles": [
+    {
+      "resolution": "640x480",
+      "camera_fps": 30.0,
+      "detection_fps": 7.88,
+      "detection_ms_mean": 28.71,
+      "process_cpu_percent": 4.2,
+      "samples": 41
+    },
+    {
+      "resolution": "1280x720",
+      "camera_fps": 16.5,
+      "detection_fps": 8.0,
+      "detection_ms_mean": 23.2,
+      "process_cpu_percent": 4.64,
+      "samples": 41
+    }
+  ],
+  "passed": true,
+  "camera": "HP Wide Vision HD Camera",
+  "unsigned_recognition_blocked": true,
+  "stop_cleared": true,
+  "workers_joined": true,
+  "templates_created": 0
+}

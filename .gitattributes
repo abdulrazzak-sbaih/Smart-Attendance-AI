@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.onnx binary
+*.png binary
+*.xlsx binary
+# Preserve the UTF-8 BOM and Windows CRLF emitted by the report exporter.
+*.csv -text !eol whitespace=cr-at-eol
+assets/models/*_LICENSE.txt -text

@@ -1,0 +1,82 @@
+{
+  "tested_at_utc": "2026-12-13T23:29:08.684583+00:00",
+  "platform": "windows",
+  "method": "Programmatically driven native Windows UI, real HP webcam and real local YuNet",
+  "camera_images_saved": false,
+  "track_ids_saved": false,
+  "production_database_used": false,
+  "cycles": [
+    {
+      "resolution": [
+        640,
+        480
+      ],
+      "camera_metrics": {
+        "width": 640,
+        "height": 480,
+        "fps": 9.8,
+        "frames": 125,
+        "target_fps": 30.0
+      },
+      "samples": 79,
+      "samples_with_faces": 0,
+      "maximum_simultaneous_faces": 0,
+      "detection_fps_median": 8.0,
+      "processing_ms_mean": 24.41,
+      "processing_ms_p95": 31.0,
+      "app_cpu_percent_of_total_mean": 3.36,
+      "sample_age_ms_mean": 139.0,
+      "quality_warning_observations": {},
+      "single_face_consecutive_pairs": 0,
+      "single_face_same_track_pairs": 0
+    },
+    {
+      "resolution": [
+        1280,
+        720
+      ],
+      "camera_metrics": {
+        "width": 1280,
+        "height": 720,
+        "fps": 9.9,
+        "frames": 121,
+        "target_fps": 30.0
+      },
+      "samples": 79,
+      "samples_with_faces": 22,
+      "maximum_simultaneous_faces": 1,
+      "detection_fps_median": 8.0,
+      "processing_ms_mean": 17.03,
+      "processing_ms_p95": 31.0,
+      "app_cpu_percent_of_total_mean": 4.72,
+      "sample_age_ms_mean": 140.61,
+      "quality_warning_observations": {
+        "quality_dark": 22,
+        "quality_blur": 22
+      },
+      "single_face_consecutive_pairs": 16,
+      "single_face_same_track_pairs": 16
+    }
+  ],
+  "pipeline_passed": true,
+  "faces_observed": true,
+  "accuracy_assessment": "No ground-truth labels or human visual accuracy assessment",
+  "camera": "HP Wide Vision HD Camera",
+  "detection_settings": {
+    "confidence": 0.75,
+    "max_fps": 8.0,
+    "input_size": 640,
+    "min_face_pixels": 70,
+    "min_brightness": 55.0,
+    "max_brightness": 220.0,
+    "min_sharpness": 80.0,
+    "track_timeout": 1.2,
+    "match_iou": 0.25
+  },
+  "disable_keeps_preview": true,
+  "detection_restart": true,
+  "stop_clears_preview_and_tracks": true,
+  "close_while_detection_active": true,
+  "both_workers_joined": true,
+  "maximum_ui_tick_gap_ms": 437.0
+}

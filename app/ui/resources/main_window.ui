@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AttendanceShell</class>
+ <widget class="QWidget" name="AttendanceShell">
+  <layout class="QHBoxLayout" name="shellLayout">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   <item>
+    <widget class="QFrame" name="sidebar">
+     <property name="minimumSize"><size><width>220</width><height>0</height></size></property>
+     <property name="maximumSize"><size><width>220</width><height>16777215</height></size></property>
+     <layout class="QVBoxLayout" name="sidebarLayout">
+      <property name="spacing"><number>6</number></property>
+      <property name="leftMargin"><number>16</number></property>
+      <property name="topMargin"><number>26</number></property>
+      <property name="rightMargin"><number>16</number></property>
+      <property name="bottomMargin"><number>20</number></property>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="workspace">
+     <layout class="QVBoxLayout" name="workspaceLayout">
+      <property name="spacing"><number>0</number></property>
+      <property name="leftMargin"><number>0</number></property>
+      <property name="topMargin"><number>0</number></property>
+      <property name="rightMargin"><number>0</number></property>
+      <property name="bottomMargin"><number>0</number></property>
+      <item>
+       <widget class="QFrame" name="topbar">
+        <property name="minimumSize"><size><width>0</width><height>66</height></size></property>
+        <layout class="QHBoxLayout" name="topbarLayout">
+         <property name="leftMargin"><number>28</number></property>
+         <property name="rightMargin"><number>28</number></property>
+        </layout>
+       </widget>
+      </item>
+      <item><widget class="QStackedWidget" name="pageStack"/></item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

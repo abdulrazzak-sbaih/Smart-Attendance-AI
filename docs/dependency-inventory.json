@@ -1,0 +1,222 @@
+[
+  {
+    "name": "alembic",
+    "version": "1.20.1",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/alembic/1.20.1/"
+  },
+  {
+    "name": "argon2-cffi",
+    "version": "25.1.0",
+    "requires_python": ">=3.8",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/argon2-cffi/25.1.0/"
+  },
+  {
+    "name": "argon2-cffi-bindings",
+    "version": "26.2.0",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/argon2-cffi-bindings/26.2.0/"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "requires_python": ">=3.10",
+    "license": "MIT-0",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/cffi/2.1.1/"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,!=3.3.*,!=3.4.*,!=3.5.*,!=3.6.*,>=2.7",
+    "license": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "source": "https://pypi.org/project/colorama/0.4.6/"
+  },
+  {
+    "name": "cryptography",
+    "version": "51.0.1",
+    "requires_python": ">=3.9, !=3.9.0, !=3.9.1",
+    "license": "Apache-2.0 OR BSD-3-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/cryptography/51.0.1/"
+  },
+  {
+    "name": "et_xmlfile",
+    "version": "2.0.0",
+    "requires_python": ">=3.8",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "source": "https://pypi.org/project/et_xmlfile/2.0.0/"
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.1",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/iniconfig/2.3.1/"
+  },
+  {
+    "name": "Mako",
+    "version": "1.4.3",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/Mako/1.4.3/"
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "requires_python": ">=3.9",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/MarkupSafe/3.0.4/"
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.5",
+    "requires_python": ">=3.12",
+    "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/numpy/2.5.5/"
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "4.14.0.94",
+    "requires_python": ">=3.6",
+    "license": "Apache 2.0",
+    "license_classifiers": [
+      "License :: OSI Approved :: Apache Software License"
+    ],
+    "source": "https://pypi.org/project/opencv-python-headless/4.14.0.94/"
+  },
+  {
+    "name": "openpyxl",
+    "version": "3.1.5",
+    "requires_python": ">=3.8",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "source": "https://pypi.org/project/openpyxl/3.1.5/"
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "requires_python": ">=3.10",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/packaging/26.4/"
+  },
+  {
+    "name": "pluggy",
+    "version": "1.7.0",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "source": "https://pypi.org/project/pluggy/1.7.0/"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "requires_python": ">=3.11",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/pycparser/3.12/"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "requires_python": ">=3.9",
+    "license": "BSD-2-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/Pygments/2.21.0/"
+  },
+  {
+    "name": "PySide6_Addons",
+    "version": "6.12.1",
+    "requires_python": "<3.16,>=3.10",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/PySide6_Addons/6.12.1/"
+  },
+  {
+    "name": "PySide6_Essentials",
+    "version": "6.12.1",
+    "requires_python": "<3.16,>=3.10",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/PySide6_Essentials/6.12.1/"
+  },
+  {
+    "name": "pytest",
+    "version": "9.2.0",
+    "requires_python": ">=3.10",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/pytest/9.2.0/"
+  },
+  {
+    "name": "pytest-qt",
+    "version": "4.5.0",
+    "requires_python": ">=3.9",
+    "license": "MIT",
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "source": "https://pypi.org/project/pytest-qt/4.5.0/"
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.2.4",
+    "requires_python": ">=3.10",
+    "license": "BSD-3-Clause",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/python-dotenv/1.2.4/"
+  },
+  {
+    "name": "ruff",
+    "version": "0.17.7",
+    "requires_python": ">=3.7",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/ruff/0.17.7/"
+  },
+  {
+    "name": "shiboken6",
+    "version": "6.12.1",
+    "requires_python": "<3.16,>=3.10",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/shiboken6/6.12.1/"
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.1.10",
+    "requires_python": ">=3.11",
+    "license": "MIT",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/SQLAlchemy/2.1.10/"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "requires_python": ">=3.9",
+    "license": "PSF-2.0",
+    "license_classifiers": [],
+    "source": "https://pypi.org/project/typing_extensions/4.16.0/"
+  }
+]

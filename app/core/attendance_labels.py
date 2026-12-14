@@ -1,0 +1,25 @@
+"""Shared, Qt-independent bilingual report headings and enum labels."""
+
+REPORT_LABELS = {
+    "number": ("Student ID", "الرقم الجامعي"),
+    "name": ("Student", "الطالب"),
+    "course": ("Course", "المقرر"),
+    "lecture": ("Lecture", "المحاضرة"),
+    "date": ("Lecture date", "تاريخ المحاضرة"),
+    "attendance_time": ("Arrival", "وقت الوصول"),
+    "status": ("Status", "الحالة"),
+    "source": ("Source", "المصدر"),
+    "operator": ("Recorded by", "سجّل بواسطة"),
+    "present": ("Present", "حاضر"),
+    "late": ("Late", "متأخر"),
+    "excused": ("Excused", "بعذر"),
+    "absent": ("Absent", "غائب"),
+    "pending": ("Pending review", "قيد المراجعة"),
+    "manual": ("Manual", "يدوي"),
+    "review": ("Review", "مراجعة"),
+    "correction": ("Correction", "تصحيح"),
+    "rate": ("Attendance %", "نسبة الحضور"),
+    "counted": ("Counted", "المحتسب"),
+    "student_summary": ("Student summary", "ملخص الطلاب"),
+    "attendance_detail": ("Attendance details", "تفاصيل الحضور"),
+}

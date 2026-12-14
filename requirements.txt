@@ -1,0 +1,12 @@
+# Matching official Qt Widgets/UiTools and Qt Multimedia distributions.
+PySide6-Essentials==6.12.1
+PySide6-Addons==6.12.1
+SQLAlchemy==2.1.10
+alembic==1.20.1
+python-dotenv==1.2.4
+argon2-cffi==25.1.0
+# CPU-only detection; headless OpenCV leaves all GUI rendering to PySide6.
+opencv-python-headless==4.14.0.94
+numpy==2.5.5
+cryptography==51.0.1
+openpyxl==3.1.5
