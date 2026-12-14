@@ -1,4 +1,4 @@
-# Smart Attendance AI
+# Smart Attendance AI.
 
 [العربية](README.ar.md) · [Windows guide](docs/WINDOWS_GUIDE.md) · [Architecture](docs/ARCHITECTURE.md) · [Schema](docs/DATABASE.md) · [Validation](docs/VALIDATION.md)
 
